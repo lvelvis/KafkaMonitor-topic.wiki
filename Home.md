@@ -116,3 +116,4 @@ python main.py 采集频率(单位 秒) 采集时长
 eg:
 每5秒采集一次，总共采集120秒
 python main.py 5 120
+![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/monitor01.png?raw=true)
