@@ -121,3 +121,15 @@ python main.py 5 120
 
 grafana图表配置
 数据源配置
+
+![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/grafana-02.png?raw=true)
+
+![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/grafana-03.jpg?raw=true)
+
+![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/grafana-04.jpg?raw=true)
+
+![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/grafana-05.jpg?raw=true)
+
+![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/grafana-06.jpg?raw=true)
+
+![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/grafana-07.jpg?raw=true)
