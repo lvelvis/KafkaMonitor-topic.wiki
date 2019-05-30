@@ -117,3 +117,5 @@ eg:
 每5秒采集一次，总共采集120秒
 python main.py 5 120
 ![](https://github.com/lvelvis/KafkaMonitor-topic/blob/master/img/monitor01.png?raw=true)
+注意： 如果(根据配置自动调整后的)采集频率时间间隔大于单次程序采样耗时，则处理完成后立即进行下一次采样，忽略采样频率设置，实际采集时长变长，但是采集次数不变 int(采集时长/采样频率)
+
